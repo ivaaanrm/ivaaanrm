@@ -8,6 +8,9 @@
 <a href="https://instagram.com/ivaaanrm">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
 </a>
+<a href="https://iromero.es">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio">
+</a>
 
 <br/><br/>
 
@@ -54,13 +57,3 @@ I am a Software & Telecommunications Engineer with a deep passion for building r
 **Data & Machine Learning**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-
----
-
-## 📊 GitHub Stats
-<br>
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ivaaanrm&theme=gotham&hide_border=true" alt="GitHub Streak" />
-</div>
-<br>
